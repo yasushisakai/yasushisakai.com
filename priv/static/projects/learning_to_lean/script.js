@@ -26,7 +26,7 @@
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.dataset.lang !== lang; });
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLang === lang)));
-    document.title = `Learning to Lean on Many Minds — ${lang === 'ja' ? '作品解説' : 'About the work'}`;
+    document.title = 'Learning to Lean on Many Minds';
     try { localStorage.setItem('learning-to-lean-language', lang); } catch (_) {}
     const hash = location.hash;
     if (hash) {
