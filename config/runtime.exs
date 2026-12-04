@@ -24,6 +24,8 @@ config :yasushisakai_com, YasushisakaiComWeb.Endpoint,
   http: [port: String.to_integer(System.get_env("PORT", "4000"))]
 
 if config_env() == :prod do
+  config :yasushisakai_com, :trust_fly_client_ip, System.get_env("FLY_APP_NAME") != nil
+
   database_url =
     System.get_env("DATABASE_URL") ||
       raise """
