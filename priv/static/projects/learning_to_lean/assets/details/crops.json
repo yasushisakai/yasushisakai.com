@@ -1,0 +1,167 @@
+[
+  {
+    "number": 1,
+    "source": "assets/baseline.png",
+    "box": [
+      0,
+      24,
+      1270,
+      738
+    ],
+    "image": "assets/details/fig-01-baseline-pareto.png",
+    "width": 1270,
+    "height": 714,
+    "ja": "精度とコストのパレート曲線",
+    "en": "Accuracy–cost Pareto curve"
+  },
+  {
+    "number": 2,
+    "source": "assets/baseline.png",
+    "box": [
+      1278,
+      24,
+      3840,
+      738
+    ],
+    "image": "assets/details/fig-02-baseline-questions.png",
+    "width": 2562,
+    "height": 714,
+    "ja": "MMLU-Proの設問と選択肢",
+    "en": "MMLU-Pro questions and choices"
+  },
+  {
+    "number": 3,
+    "source": "assets/baseline.png",
+    "box": [
+      0,
+      738,
+      3840,
+      2160
+    ],
+    "image": "assets/details/fig-03-baseline-answers.png",
+    "width": 3840,
+    "height": 1422,
+    "ja": "3モデルの解答結果",
+    "en": "Answers from the three models"
+  },
+  {
+    "number": 4,
+    "source": "assets/training_1.png",
+    "box": [
+      0,
+      28,
+      1900,
+      488
+    ],
+    "image": "assets/details/fig-04-training_1-loss.png",
+    "width": 1900,
+    "height": 460,
+    "ja": "ロスの推移",
+    "en": "Training loss"
+  },
+  {
+    "number": 5,
+    "source": "assets/training_1.png",
+    "box": [
+      1900,
+      12,
+      3840,
+      322
+    ],
+    "image": "assets/details/fig-05-training_1-legend.png",
+    "width": 1940,
+    "height": 310,
+    "ja": "パラメータの凡例",
+    "en": "Parameter legend"
+  },
+  {
+    "number": 6,
+    "source": "assets/training_1.png",
+    "box": [
+      0,
+      488,
+      3840,
+      2160
+    ],
+    "image": "assets/details/fig-06-training_1-weights.png",
+    "width": 3840,
+    "height": 1672,
+    "ja": "3モデルの重みと正答確率の予測",
+    "en": "Weights and accuracy predictions"
+  },
+  {
+    "number": 7,
+    "source": "assets/training_2.png",
+    "box": [
+      0,
+      24,
+      1910,
+      724
+    ],
+    "image": "assets/details/fig-07-training_2-utility.png",
+    "width": 1910,
+    "height": 700,
+    "ja": "効用の推移",
+    "en": "Utility over generations"
+  },
+  {
+    "number": 8,
+    "source": "assets/training_2.png",
+    "box": [
+      0,
+      724,
+      1910,
+      2160
+    ],
+    "image": "assets/details/fig-08-training_2-search.png",
+    "width": 1910,
+    "height": 1436,
+    "ja": "探索過程と全体の軌跡",
+    "en": "Search process and overall trajectory"
+  },
+  {
+    "number": 9,
+    "source": "assets/training_2.png",
+    "box": [
+      1918,
+      0,
+      3840,
+      2160
+    ],
+    "image": "assets/details/fig-09-training_2-routers.png",
+    "width": 1922,
+    "height": 2160,
+    "ja": "32通りのルーター候補",
+    "en": "The 32 candidate routers"
+  },
+  {
+    "number": 10,
+    "source": "assets/validation.png",
+    "box": [
+      0,
+      24,
+      1270,
+      738
+    ],
+    "image": "assets/details/fig-10-validation-pareto.png",
+    "width": 1270,
+    "height": 714,
+    "ja": "単体モデルと委任ネットワークの比較",
+    "en": "Individual models versus the delegation network"
+  },
+  {
+    "number": 11,
+    "source": "assets/validation.png",
+    "box": [
+      0,
+      738,
+      3840,
+      2160
+    ],
+    "image": "assets/details/fig-11-validation-delegation.png",
+    "width": 3840,
+    "height": 1422,
+    "ja": "委任・選択・影響度の検証",
+    "en": "Delegation, selection, and influence"
+  }
+]
