@@ -25,7 +25,7 @@
       "image": "assets/details/fig-01-baseline-pareto-focus.png",
       "width": 580,
       "height": 530,
-      "ja": "1.7B・8Bの比較点周辺（全体図からの抜粋）",
+      "ja": "1.7B・8Bの比較点周辺",
       "en": "Detail around the 1.7B and 8B comparison points"
     }
   },
@@ -41,6 +41,7 @@
     "image": "assets/details/fig-02-baseline-questions.png",
     "width": 256,
     "height": 708,
+    "max_scale": 1,
     "ja": "MMLU-Proの設問と選択肢の例",
     "en": "Example MMLU-Pro question and choices",
     "display": "integer-crop"
@@ -87,7 +88,7 @@
       "image": "assets/details/fig-04-training_1-loss-focus.png",
       "width": 530,
       "height": 388,
-      "ja": "ロス推移の後半と3モデルの終点（抜粋）",
+      "ja": "ロス推移の後半と3モデルの終点",
       "en": "Later training loss and the three model endpoints"
     }
   },
@@ -119,7 +120,8 @@
     "image": "assets/details/fig-06-training_1-weights.png",
     "width": 343,
     "height": 559,
-    "ja": "重みと正答確率の予測（抜粋）",
+    "max_scale": 1,
+    "ja": "重みと正答確率の予測",
     "en": "Detail of weights and accuracy predictions",
     "display": "integer-crop"
   },
@@ -149,7 +151,7 @@
       "image": "assets/details/fig-07-training_2-utility-focus.png",
       "width": 584,
       "height": 700,
-      "ja": "効用推移の前半（約1〜30世代、抜粋）",
+      "ja": "効用推移の前半（約1〜30世代）",
       "en": "Early utility trend (approximately generations 1–30)"
     }
   },
@@ -211,7 +213,7 @@
       "image": "assets/details/fig-10-validation-pareto-focus.png",
       "width": 585,
       "height": 686,
-      "ja": "低コスト域での精度・コスト比較（抜粋）",
+      "ja": "低コスト域での精度・コスト比較",
       "en": "Accuracy–cost comparison in the low-cost region"
     }
   },

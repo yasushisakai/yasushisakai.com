@@ -23,7 +23,8 @@
       const gap = panels ? parseFloat(getComputedStyle(panels).columnGap) || 0 : 0;
       const available = viewport.clientWidth - gap * Math.max(0, images.length - 1);
       // Never resample to a fractional size. Narrow screens scroll at 1×.
-      const scale = Math.max(1, Math.min(2, Math.floor(available / nativeWidth)));
+      const maxScale = Number(viewport.dataset.maxScale) || 2;
+      const scale = Math.max(1, Math.min(maxScale, Math.floor(available / nativeWidth)));
       viewport.style.setProperty('--integer-scale', scale);
       viewport.dataset.overflow = String(nativeWidth * scale + gap * Math.max(0, images.length - 1) > viewport.clientWidth);
     });
