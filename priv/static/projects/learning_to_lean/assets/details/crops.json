@@ -12,37 +12,54 @@
     "width": 1270,
     "height": 714,
     "ja": "精度とコストのパレート曲線",
-    "en": "Accuracy–cost Pareto curve"
+    "en": "Accuracy–cost Pareto curve",
+    "display": "focused-graph",
+    "focus": {
+      "source": "assets/baseline.png",
+      "box": [
+        0,
+        180,
+        580,
+        710
+      ],
+      "image": "assets/details/fig-01-baseline-pareto-focus.png",
+      "width": 580,
+      "height": 530,
+      "ja": "1.7B・8Bの比較点周辺（全体図からの抜粋）",
+      "en": "Detail around the 1.7B and 8B comparison points"
+    }
   },
   {
     "number": 2,
     "source": "assets/baseline.png",
     "box": [
-      1278,
-      24,
-      3840,
-      738
+      2046,
+      28,
+      2302,
+      736
     ],
     "image": "assets/details/fig-02-baseline-questions.png",
-    "width": 2562,
-    "height": 714,
-    "ja": "MMLU-Proの設問と選択肢",
-    "en": "MMLU-Pro questions and choices"
+    "width": 256,
+    "height": 708,
+    "ja": "MMLU-Proの設問と選択肢の例",
+    "en": "Example MMLU-Pro question and choices",
+    "display": "integer-crop"
   },
   {
     "number": 3,
     "source": "assets/baseline.png",
     "box": [
       0,
-      738,
-      3840,
-      2160
+      779,
+      206,
+      919
     ],
     "image": "assets/details/fig-03-baseline-answers.png",
-    "width": 3840,
-    "height": 1422,
-    "ja": "3モデルの解答結果",
-    "en": "Answers from the three models"
+    "width": 206,
+    "height": 140,
+    "ja": "Qwen 3 1.7Bの解答結果の例",
+    "en": "Example answers from Qwen 3 1.7B",
+    "display": "integer-crop"
   },
   {
     "number": 4,
@@ -57,37 +74,54 @@
     "width": 1900,
     "height": 460,
     "ja": "ロスの推移",
-    "en": "Training loss"
+    "en": "Training loss",
+    "display": "focused-graph",
+    "focus": {
+      "source": "assets/training_1.png",
+      "box": [
+        940,
+        100,
+        1470,
+        488
+      ],
+      "image": "assets/details/fig-04-training_1-loss-focus.png",
+      "width": 530,
+      "height": 388,
+      "ja": "ロス推移の後半と3モデルの終点（抜粋）",
+      "en": "Later training loss and the three model endpoints"
+    }
   },
   {
     "number": 5,
     "source": "assets/training_1.png",
     "box": [
       1900,
-      12,
-      3840,
-      322
+      33,
+      2027,
+      319
     ],
     "image": "assets/details/fig-05-training_1-legend.png",
-    "width": 1940,
-    "height": 310,
-    "ja": "パラメータの凡例",
-    "en": "Parameter legend"
+    "width": 127,
+    "height": 286,
+    "ja": "第14層のパラメータ凡例",
+    "en": "Layer 14 parameter legend",
+    "display": "integer-crop"
   },
   {
     "number": 6,
     "source": "assets/training_1.png",
     "box": [
-      0,
-      488,
-      3840,
-      2160
+      13,
+      492,
+      356,
+      1051
     ],
     "image": "assets/details/fig-06-training_1-weights.png",
-    "width": 3840,
-    "height": 1672,
-    "ja": "3モデルの重みと正答確率の予測",
-    "en": "Weights and accuracy predictions"
+    "width": 343,
+    "height": 559,
+    "ja": "重みと正答確率の予測（抜粋）",
+    "en": "Detail of weights and accuracy predictions",
+    "display": "integer-crop"
   },
   {
     "number": 7,
@@ -102,37 +136,54 @@
     "width": 1910,
     "height": 700,
     "ja": "効用の推移",
-    "en": "Utility over generations"
+    "en": "Utility over generations",
+    "display": "focused-graph",
+    "focus": {
+      "source": "assets/training_2.png",
+      "box": [
+        0,
+        24,
+        584,
+        724
+      ],
+      "image": "assets/details/fig-07-training_2-utility-focus.png",
+      "width": 584,
+      "height": 700,
+      "ja": "効用推移の前半（約1〜30世代、抜粋）",
+      "en": "Early utility trend (approximately generations 1–30)"
+    }
   },
   {
     "number": 8,
     "source": "assets/training_2.png",
     "box": [
-      0,
-      724,
-      1910,
-      2160
+      685,
+      1163,
+      1249,
+      1678
     ],
     "image": "assets/details/fig-08-training_2-search.png",
-    "width": 1910,
-    "height": 1436,
-    "ja": "探索過程と全体の軌跡",
-    "en": "Search process and overall trajectory"
+    "width": 564,
+    "height": 515,
+    "ja": "探索過程の詳細",
+    "en": "Detail of the search process",
+    "display": "integer-crop"
   },
   {
     "number": 9,
     "source": "assets/training_2.png",
     "box": [
-      1918,
+      1919,
       0,
-      3840,
-      2160
+      2403,
+      292
     ],
     "image": "assets/details/fig-09-training_2-routers.png",
-    "width": 1922,
-    "height": 2160,
-    "ja": "32通りのルーター候補",
-    "en": "The 32 candidate routers"
+    "width": 484,
+    "height": 292,
+    "ja": "ルーター候補の例（router 01）",
+    "en": "Example candidate router (router 01)",
+    "display": "integer-crop"
   },
   {
     "number": 10,
@@ -147,7 +198,22 @@
     "width": 1270,
     "height": 714,
     "ja": "単体モデルと委任ネットワークの比較",
-    "en": "Individual models versus the delegation network"
+    "en": "Individual models versus the delegation network",
+    "display": "focused-graph",
+    "focus": {
+      "source": "assets/validation.png",
+      "box": [
+        0,
+        24,
+        585,
+        710
+      ],
+      "image": "assets/details/fig-10-validation-pareto-focus.png",
+      "width": 585,
+      "height": 686,
+      "ja": "低コスト域での精度・コスト比較（抜粋）",
+      "en": "Accuracy–cost comparison in the low-cost region"
+    }
   },
   {
     "number": 11,
@@ -162,6 +228,54 @@
     "width": 3840,
     "height": 1422,
     "ja": "委任・選択・影響度の検証",
-    "en": "Delegation, selection, and influence"
+    "en": "Delegation, selection, and influence",
+    "display": "split-panels",
+    "parts": [
+      {
+        "suffix": "a",
+        "source": "assets/validation.png",
+        "box": [
+          0,
+          743,
+          193,
+          1099
+        ],
+        "image": "assets/details/fig-11a-validation-matrix.png",
+        "width": 193,
+        "height": 356,
+        "ja": "委任マトリクス",
+        "en": "Delegation matrix"
+      },
+      {
+        "suffix": "b",
+        "source": "assets/validation.png",
+        "box": [
+          23,
+          1122,
+          193,
+          1710
+        ],
+        "image": "assets/details/fig-11b-validation-selection.png",
+        "width": 170,
+        "height": 588,
+        "ja": "委任・選択結果",
+        "en": "Delegation and selection"
+      },
+      {
+        "suffix": "c",
+        "source": "assets/validation.png",
+        "box": [
+          18,
+          1705,
+          200,
+          2160
+        ],
+        "image": "assets/details/fig-11c-validation-influence.png",
+        "width": 182,
+        "height": 455,
+        "ja": "正誤と影響度",
+        "en": "Correctness and influence"
+      }
+    ]
   }
 ]

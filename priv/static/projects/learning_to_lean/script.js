@@ -14,8 +14,23 @@
       fittedLine.style.letterSpacing = `${spacing + difference / characters}px`;
     }
   }
+  function fitDetailImages() {
+    document.querySelectorAll('.pixel-viewport').forEach(viewport => {
+      if (!viewport.clientWidth) return;
+      const images = [...viewport.querySelectorAll('img')];
+      const nativeWidth = images.reduce((sum, img) => sum + Number(img.getAttribute('width')), 0);
+      const panels = viewport.querySelector('.split-panels');
+      const gap = panels ? parseFloat(getComputedStyle(panels).columnGap) || 0 : 0;
+      const available = viewport.clientWidth - gap * Math.max(0, images.length - 1);
+      // Never resample to a fractional size. Narrow screens scroll at 1×.
+      const scale = Math.max(1, Math.min(2, Math.floor(available / nativeWidth)));
+      viewport.style.setProperty('--integer-scale', scale);
+      viewport.dataset.overflow = String(nativeWidth * scale + gap * Math.max(0, images.length - 1) > viewport.clientWidth);
+    });
+  }
   fitTitle();
   window.addEventListener('resize', fitTitle);
+  window.addEventListener('resize', fitDetailImages);
   if (document.fonts) {
     document.fonts.ready.then(fitTitle);
     document.fonts.addEventListener('loadingdone', fitTitle);
@@ -27,6 +42,7 @@
     document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.dataset.lang !== lang; });
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLang === lang)));
     document.title = 'Learning to Lean on Many Minds';
+    fitDetailImages();
     try { localStorage.setItem('learning-to-lean-language', lang); } catch (_) {}
     const hash = location.hash;
     if (hash) {
